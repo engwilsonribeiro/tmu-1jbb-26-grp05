@@ -515,40 +515,6 @@ html{
     line-height: 1.7;
 }
 
-/* DESENVOLVEDORES */
-
-.ra-developers {
-    padding: 95px 7%;
-    background: var(--ra-light);
-}
-
-.ra-developers-heading h2 {
-    color: #fff;
-}
-
-.ra-developers-heading>p {
-    color: #c5d7e3;
-}
-
-.ra-developers .ra-section-heading {
-    background: var(--ra-blue-deep);
-    padding: 38px;
-    border-radius: 10px;
-    margin-bottom: 30px;
-}
-
-.ra-developers .ra-eyebrow {
-    color: #a9d2ee;
-}
-
-.ra-dev-card .ra-person-photo {
-    background: linear-gradient(145deg, #dceaf3, #f4f8fb);
-}
-
-.ra-dev-card .ra-person-info h3 {
-    font-size: 21px;
-}
-
 /* FINAL */
 
 .ra-final {
@@ -659,8 +625,7 @@ html{
         padding: 65px 7%;
     }
 
-    .ra-section,
-    .ra-developers {
+    .ra-section {
         padding: 70px 6%;
     }
 
@@ -688,10 +653,6 @@ html{
 
     .ra-founder-symbol span {
         font-size: 45px;
-    }
-
-    .ra-developers .ra-section-heading {
-        padding: 28px;
     }
 
     .ra-final h2 {
